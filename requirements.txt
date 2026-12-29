@@ -1,0 +1,8 @@
+numpy<3
+pandas<3
+requests
+joblib
+streamlit
+plotly
+scikit-learn==1.6.1
+openpyxl
