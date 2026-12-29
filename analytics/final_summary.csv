@@ -1,0 +1,9 @@
+Metric,Value
+Occupancy Accuracy,100.00%
+Occupancy Precision,1.0000
+Occupancy Recall,1.0000
+Occupancy F1,1.0000
+Power MAE (W),1.07
+Power RMSE (W),1.83
+Power R²,0.9990
+Power MAPE (%),1.47%
